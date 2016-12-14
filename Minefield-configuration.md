@@ -1,8 +1,8 @@
 #Minefield
 The teams can change the minefield in order to achieve a higher degree of difficulty and similarity of the real environment. On the "hratc2017_framework" there is a file that swaps the minefield in a easy way. To switch, follow the steps: 
 
-$cd ~/hratc2017_workspace/src/hratc2017_framework/settings
-$./Change_Minefield
+`$cd ~/hratc2017_workspace/src/hratc2017_framework/settings` <br />
+`$./Change_Minefield`
 
 When you execute this file, it will ask you which minefield do you want. The options are: 
 1 - Flat minefield: this minefield is totally flat, there is no ripples or holes. It is the easier minefield, and the robot will not jump while it moves;
