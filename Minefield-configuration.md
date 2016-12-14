@@ -9,10 +9,10 @@ There are three options of scenarios: <br />
 
 To set the type of the scenario to be used, open the file "world-park.launch" and uncomment the line associated with the chosen scenario: 
 
-`<!-- Set the type of terrain-->`<br />
-`<!--  <arg name="world" default="$(find hratc2017_framework)/description/worlds/flatMinefield.world" />-->`<br />
-`<arg name="world" default="$(find hratc2017_framework)/description/worlds/softWavyMinefield.world" />`<br />
-`<!--  <arg name="world" default="$(find hratc2017_framework)/description/worlds/hardWavyMinefield.world" />-->`
+`      <!-- Set the type of terrain-->`<br />
+`<!--  <arg name="scenario" default="flatMinefield"/>-->`<br />
+`<arg name="scenario" default="softWavyMinefield"/>`<br />
+`<!--  <arg name="scenario" default="hardWavyMinefield"/>-->`
 
 In the example above, the chosen scenario is the soft wavy minefield.
 
