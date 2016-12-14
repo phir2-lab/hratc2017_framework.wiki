@@ -9,4 +9,5 @@ When you execute this file, it will ask you which minefield do you want. The opt
 2 - Soft wavy minefield: this minefield has some soft ripples, and the aim is propose a little more difficult minefield and almost similar to the real environment;<br />
 3 - Hard wavy minefield: this is the hardest minefield, and the aim of this one is test your code in the worst scenario.<br />
 
-Still, it is necessary that the framework is closed to change the minefield. Go to the address previously presented, run it, and choose your option. Then execute the framework normally.
+Still, it is necessary that the framework is closed to change the minefield. Go to the address previously presented, run it, and choose your option. Then execute the framework normally.<br />
+It is important to enforce that the initial position of the robot and the obstacles positions remains equal to all minefield. The only change is on the minefield, and nothing else that is on it.
