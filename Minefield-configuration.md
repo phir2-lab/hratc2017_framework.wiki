@@ -4,9 +4,9 @@ The teams can change the minefield in order to achieve a higher degree of diffic
 `$cd ~/hratc2017_workspace/src/hratc2017_framework/settings` <br />
 `$./Change_Minefield`
 
-When you execute this file, it will ask you which minefield do you want. The options are: 
-1 - Flat minefield: this minefield is totally flat, there is no ripples or holes. It is the easier minefield, and the robot will not jump while it moves;
-2 - Soft wavy minefield: this minefield has some soft ripples, and the aim is propose a little more difficult minefield and almost similar to the real environment;
-3 - Hard wavy minefield: this is the hardest minefield, and the aim of this one is test your code in the worst scenario.
+When you execute this file, it will ask you which minefield do you want. The options are: <br />
+1 - Flat minefield: this minefield is totally flat, there is no ripples or holes. It is the easier minefield, and the robot will not jump while it moves;<br />
+2 - Soft wavy minefield: this minefield has some soft ripples, and the aim is propose a little more difficult minefield and almost similar to the real environment;<br />
+3 - Hard wavy minefield: this is the hardest minefield, and the aim of this one is test your code in the worst scenario.<br />
 
 Still, it is necessary that the framework is closed to change the minefield. Go to the address previously presented, run it, and choose your option. Then execute the framework normally.
