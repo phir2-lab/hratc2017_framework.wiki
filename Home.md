@@ -1,6 +1,6 @@
 # HRATC2017 Framework
 
-This repository contains the framework used in the [HRATC2017](http://inf.ufrgs.br/hratc2017/HRATC2017/Welcome.html) robot programming competition, with all description, simulation and evaluation components.
+This repository contains the framework used in the [HRATC2017](http://inf.ufrgs.br/hratc2017/HRATC2017/Welcome.html) robot programming competition, with all description, simulation using Gazebo and judge components.
 
 ## Organization
 
@@ -23,6 +23,15 @@ Source code of all simulation and evaluation (judge) components.
 - hratc.rviz
 
 rviz configuration file showing the minefield, the robot, its sensor measurements, and all metrics used by the judge of the challenge (mines positions, true and false detections, etc).
+
+## How to run the HRATC framework?
+
+For complete installation instructions check http://inf.ufrgs.br/hratc2017/HRATC2017/Simulator.html
+But if you already installed the framework, you just need to run the file "run_simulation.launch" to start the simulation of the robot in gazebo, the simulation of the metal detector, the judge, and the visualization in rviz.
+
+`roslaunch hratc2017_framework run_simulation.launch`
+
+You can change the type of the simulated scenario to increase or decrease the difficulty of the robot control, and better prepare for the real environment. See [here](Minefield-configuration).
 
 ## Contributions
 
